@@ -9,10 +9,10 @@ Projeto de análise de dados de vendas utilizando **Python, NumPy, Pandas e Matp
 - Identificar as regiões com maior desempenho comercial.
 
 ### Tecnologias
-- Python
-- NumPy
-- Pandas
-- Matplotlib
+- Python:
+    - NumPy
+    - Pandas
+    - Matplotlib
 
 ### Propósito
 Auxiliar na tomada de decisões estratégicas, otimizando estoques, direcionando campanhas de marketing e identificando oportunidades de crescimento por meio da análise de dados.
