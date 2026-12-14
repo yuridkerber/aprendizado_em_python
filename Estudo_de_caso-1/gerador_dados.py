@@ -1,4 +1,4 @@
-"""IMPORTAÇÃO"""
+#IMPORTAÇÃO
 
 # Importação da biblioteca para manipulação de dados em tabelas
 import pandas as pd
@@ -20,12 +20,7 @@ from datetime import datetime, timedelta
 
 
 
-
-
-
-
-
-# Definição da função para gerar dados fictícios de vendas
+# DEFININDO A FUNÇÃO EM SI
 # Gera um DataFrame(tabela de dados do pandas) do Pandas com dados de vendas fictícios.
 def gerador_dados_ficticios(num_registros = 600):
 
@@ -96,8 +91,9 @@ def gerador_dados_ficticios(num_registros = 600):
             'Estado': cidades_estados [cidade]
         })
 
-        # Mensagem final indicando que a geração terminou
-        print("Geração de dados concluida.\n")
+    
+    # Mensagem final indicando que a geração terminou
+    print("Geração de dados concluida.\n")
 
-        # Retorna os dados no formato de DataFrain
-        return pd. DataFrame(dados_vendas)
+    # Retorna os dados no formato de DataFrain
+    return pd. DataFrame(dados_vendas)
